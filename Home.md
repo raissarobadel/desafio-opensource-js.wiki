@@ -85,3 +85,35 @@ Variáveis são como “caixinhas” que armazenam dados na memória do computad
 <h2> O que são constantes? </h2>
 
 Constantes são como caixinhas que armazenam dados na memória, mas, ao contrário das variáveis, o valor guardado nelas não pode ser alterado depois de atribuído. Elas são chamadas de constantes justamente porque o valor armazenado é fixo e imutável.
+
+<br>
+
+<h2> O que são vetores? </h2>
+
+Vetores são uma espécie de “armários” que guardam vários valores em uma só variável ou constante ao mesmo tempo, de forma que não é necessário ficar declarando cada hora declarando uma diferente. Quando trabalhando com vetores, claramente existem posições para cada item da variável, uma ordem de escrita. Essa ordem começa da posição 0. Olhando no terminal, quando exibe-se uma variável ou constante sem especificar qual valor dela deve aparecer, aparecem todos os valores dela numerados, do 0 até o último item. O importante é que começa do 0, e que para puxar um valor específico, escreve-se após o nome da variável/constante, um par de colchetes “[ x ]” com o número respectivo da posição do valor desejado.
+
+<br>
+
+<h2> O que são matrizes? </h2>
+
+Matrizes são vetores bidimensionais, você consegue armazenar nelas vários vetores ao mesmo tempo, facilitando assim para localizar um vetor específico ou até mesmo uma parte específica de um vetor específico. Se você quer selecionar uma variável específica do vetor específico, também é bem fácil! Basta somente escrever dois colchetes de posição, um ao lado do outro! O primeiro servirá para selecionar o vetor (linha), o segundo para a variável (coluna)!
+
+<h3> Quando usar cada tipo? </h3>
+
+<ul>
+  <li><strong>Variável:</strong> Quando guardar uma informação simples. Um nome, CPF ou número de telefone.</li>
+  <li><strong>Vetor:</strong> Quando guardar uma coleção de informações/variáveis do mesmo tipo.</li>
+  <li><strong>Matriz:</strong> Quando guardar um grupo de coleções de informações.</li>
+</ul>
+
+<br>
+
+<h2> O que são operadores? </h2>
+
+Os operadores são caracteres usados para atribuir um cálculo de acordo com a necessidade ao uso de uma variável. Essencialmente, eles são a base para construir expressões que manipulam dados, realizando desde cálculos aritméticos e comparações lógicas até atribuições de valores e controle de fluxo, sendo cruciais para a lógica e o processamento em qualquer programa.
+
+<h3> Tipos de operadores </h3>
+
+<ul>
+  <li><strong>Operadores aritiméticos:</strong> São operadores que realizam cálculos e operações matemáticas básicas, adição, subtração, divisão, multiplicação e módulo (resto de divisão).</li>
+</ul>
